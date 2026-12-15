@@ -57,6 +57,7 @@ GNU/Linux es un sistema operativo multiusuario y multitarea basado en la arquite
 
 ```bash
 ping -c 4
+````
 
 ### 4. Práctica 2: Ampliación
 
