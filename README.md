@@ -1,2 +1,2 @@
-# Linux-B-sico
+# Linux-Básico
 Linux
