@@ -57,3 +57,9 @@ GNU/Linux es un sistema operativo multiusuario y multitarea basado en la arquite
 
 ```bash
 ping -c 4
+
+### 4. Práctica 2: Ampliación
+
+Estudio de Rocky Linux y realización de actividades relacionadas con la instalación y gestión de paquetes.
+
+## 5. Bibliografía
